@@ -1,0 +1,1 @@
+Este workshop consiste de un sistema de monitoreo de temperatura con control por capas e integración IoT, que activa una alerta cuando la temperatura supera los 30 °C y visualiza datos en tiempo real mediante ThingSpeak.
